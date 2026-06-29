@@ -1,0 +1,22 @@
+[
+  {
+    "skill": "navigate_to",
+    "target": "table"
+  },
+  {
+    "skill": "look_for",
+    "object": "red cup"
+  },
+  {
+    "skill": "pick",
+    "object": "red cup"
+  },
+  {
+    "skill": "navigate_to",
+    "target": "shelf"
+  },
+  {
+    "skill": "place",
+    "target": "shelf"
+  }
+]

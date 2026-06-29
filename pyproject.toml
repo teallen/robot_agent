@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-agent"
+version = "0.1.0"
+description = "A minimal VLM/LLM-planned robot agent demo with mock skills and ROS2/Isaac Sim extension points."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "robot-agent contributors" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8"
+]
+
+[project.scripts]
+robot-agent = "robot_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["robot_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

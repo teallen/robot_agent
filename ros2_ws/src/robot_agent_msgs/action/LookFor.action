@@ -1,0 +1,7 @@
+string object
+---
+bool success
+bool visible
+string message
+---
+string state

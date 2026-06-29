@@ -1,0 +1,13 @@
+command_topic: /robot_agent/manipulation_command
+objects:
+  red cup:
+    command: pick:red cup
+    grasp_marker_x: 1.6
+    grasp_marker_y: 0.0
+    grasp_marker_z: 1.05
+targets:
+  shelf:
+    command: place:shelf
+    place_x: -1.4
+    place_y: 0.8
+    place_z: 1.25
